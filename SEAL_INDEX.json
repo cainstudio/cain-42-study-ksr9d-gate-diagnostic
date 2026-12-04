@@ -1,0 +1,17 @@
+{
+ "seals": {
+  "ksr9d-gate-diagnostic-2026-12-01": {
+   "seal_label": "OMEGA-000001599",
+   "seal_number": 1599,
+   "verdict": "ALLOWED",
+   "authorizes": true,
+   "merkle_root": "4997ba4842c52e891ab07730583fc1c24a6f8e0ad71408275221da7c515a9219",
+   "verifier": "recorded seal (entry rebuilt from the signed seal file)",
+   "ip_flagged": 0,
+   "decision_id": "fd_c38cfc6269514748963ef602",
+   "sealed_at": "2026-12-01T21:19:31Z",
+   "bundle": "https://clawx.click/evidence/ksr9d-gate-diagnostic-2026-12-01/",
+   "restored_from_signed_seal": true
+  }
+ }
+}

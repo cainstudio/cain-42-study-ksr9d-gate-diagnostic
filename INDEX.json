@@ -1,0 +1,11 @@
+[
+ {
+  "bundle": "ksr9d-gate-diagnostic-2026-12-01",
+  "seal": "OMEGA-000001599",
+  "verdict": "ALLOWED",
+  "sealed_at": "2026-12-01T21:19:31Z",
+  "sealed_merkle_root": "4997ba4842c52e891ab07730583fc1c24a6f8e0ad71408275221da7c515a9219",
+  "root_matches": true,
+  "study_verdict": "GATE_NOT_UNDERPOWERED_SEARCH_IS_BOTTLENECK"
+ }
+]
